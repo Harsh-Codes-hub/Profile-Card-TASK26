@@ -54,19 +54,19 @@ main {
     border: 2px solid var(--border-muted);
     border-radius: 20px;
     border-top-color: var(--border);
-    &:hover .card-wrapper{
-        background-image: linear-gradient(
-          to bottom,
-          var(--bg),
-          var(--bg-light) 40%
-        );
+    &:hover .card-wrapper {
+      background-image: linear-gradient(
+        to bottom,
+        var(--bg),
+        var(--bg-light) 40%
+      );
     }
     .card-wrapper {
-        background-image: linear-gradient(
-          to bottom,
-          var(--bg),
-          var(--bg-light) 80%
-        );
+      background-image: linear-gradient(
+        to bottom,
+        var(--bg),
+        var(--bg-light) 80%
+      );
       height: 100%;
       width: 100%;
       padding: 20px 25px;
